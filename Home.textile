@@ -1,6 +1,6 @@
 Welcome to the Genome-position wiki!
-## # These scripts were used for dealing with bed file and fasta file.
-## 1.Convert bed to fasta# 
+## These scripts were used for dealing with bed file and fasta file.
+## Convert bed to fasta# 
 Usage: 
 
 
